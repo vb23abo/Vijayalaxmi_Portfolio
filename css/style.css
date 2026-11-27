@@ -8531,6 +8531,10 @@ h1, h2, h3, h4, h5,
           color: #fff;
           line-height: 1.2;
           font-weight: 800; }
+          .owl-carousel.home-slider .slider-item .slider-text h1.hero-role {
+            font-size: 40px;
+            line-height: 1.25;
+            max-width: 18em; }
           .owl-carousel.home-slider .slider-item .slider-text h1 span {
             font-weight: 800;
             color: #ffbd39; }
@@ -8820,6 +8824,15 @@ h1, h2, h3, h4, h5,
     font-weight: 600;
     letter-spacing: 3px;
     text-transform: uppercase; }
+  .resume-wrap .skills-line {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.82); }
 
 .services-1 {
   margin-bottom: 40px;
@@ -9738,6 +9751,10 @@ body {
   .owl-carousel.home-slider .slider-item .slider-text h1 {
     font-size: 34px; }
 
+  .owl-carousel.home-slider .slider-item .slider-text h1.hero-role {
+    font-size: 22px;
+    max-width: none; }
+
   .owl-carousel.home-slider .slider-item .slider-text h2 {
     font-size: 22px;
     color: #fff; }
@@ -9905,6 +9922,10 @@ body {
 #projects-section .jc-card .text span {
   color: #1a1a1a; }
 
+#projects-section .project .text h3,
+#projects-section .project .text span {
+  color: #111; }
+
 @media (max-width: 767.98px) {
   #projects-section .jc-card {
     background-size: 188px auto;
@@ -9927,7 +9948,20 @@ body {
   #projects-section .jc-card .text span {
     color: #fff;
     letter-spacing: 1px;
-    line-height: 1.35; } }
+    line-height: 1.35; }
+
+  #projects-section .project.img:not(.jc-card) .overlay {
+    opacity: 1;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.88) 128px, rgba(0, 0, 0, 0.15) 128px); }
+  #projects-section .project.img:not(.jc-card) .text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12px;
+    max-width: 100%; }
+  #projects-section .project.img:not(.jc-card) .text h3,
+  #projects-section .project.img:not(.jc-card) .text span {
+    color: #fff; } }
 
 .jc-logo {
   display: block;
@@ -9937,6 +9971,14 @@ body {
   margin: 0.25rem auto 0;
   background: #fff;
   border-radius: 6px; }
+
+.arch-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0 1.75rem;
+  border-radius: 10px;
+  background: #0b1016; }
 
 .about-author .bio {
   flex: 0 0 112px;

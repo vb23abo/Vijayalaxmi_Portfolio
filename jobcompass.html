@@ -40,16 +40,16 @@
 	          <li class="nav-item"><a href="index.html#about-section" class="nav-link"><span>About</span></a></li>
 	          <li class="nav-item"><a href="index.html#experience-section" class="nav-link"><span>Experience</span></a></li>
 	          <li class="nav-item"><a href="index.html#education-section" class="nav-link"><span>Education</span></a></li>
+	          <li class="nav-item"><a href="index.html#services-section" class="nav-link"><span>Expertise</span></a></li>
 	          <li class="nav-item"><a href="index.html#skills-section" class="nav-link"><span>Skills</span></a></li>
 	          <li class="nav-item"><a href="index.html#projects-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="index.html#blog-section" class="nav-link"><span>My Blog</span></a></li>
 	          <li class="nav-item"><a href="index.html#contact-section" class="nav-link"><span>Contact</span></a></li>
 	        </ul>
 	      </div>
 	    </div>
 	  </nav>
 
-	  <section class="hero-wrap js-fullheight" style="background-image: url('images/ai_ml.jpg');" data-stellar-background-ratio="0.5">
+	  <section class="hero-wrap js-fullheight" style="background-image: url('images/bg-jobcompass.jpg'); background-position: right center;" data-stellar-background-ratio="0.5">
       <div class="overlay"></div>
       <div class="container">
         <div class="row no-gutters slider-text js-fullheight align-items-end justify-content-center">
@@ -70,14 +70,14 @@
         <div class="row">
           <div class="col-lg-8 ftco-animate">
             <h2 class="mb-3">AI-Powered Career Platform for UK Tech Job Seekers</h2>
-            <p class="mb-4"><strong>September 2025 – Present</strong> · Personal product · Glasgow</p>
+            <p class="mb-4"><strong>September 2026 – Present</strong> · Personal project · Glasgow</p>
             <p>
               JobCompass is the career product I am building for UK tech professionals and graduates, including international candidates who need a visa sponsor.
               It runs one loop: <strong>Resume → Discover → Match → Apply → Prepare → Track</strong>.
               Roles come from company career sites rather than LinkedIn or Indeed, and each listing is tagged with visa sponsorship intelligence from the UK Home Office register of licensed sponsors.
             </p>
             <p>
-              <img src="images/JobCompass_Logo.png" alt="JobCompass logo: a compass needle through a letter C, with the wordmark JobCompass-VB" class="jc-logo">
+              <img src="images/logo-jobcompass.png" alt="JobCompass logo: a compass needle through a letter C, with the name JobCompass" class="jc-logo">
             </p>
             <p class="mt-3">
               <a href="https://github.com/vb23abo/JobCompass-Public" target="_blank" rel="noopener" class="btn btn-primary py-3 px-4 mr-2 mb-2">View on GitHub</a>
@@ -106,6 +106,7 @@
               The rule is simple: a module that talks to the open web is an agent. A module that works on stored product data is a deterministic pipeline.
               Scraping, AutoApplier, and company research adapt when sites change. Auth, resume processing, match materialisation, the tracker, and analytics stay in FastAPI services with PostgreSQL as the source of truth.
             </p>
+            <img class="arch-diagram" src="images/arch-jobcompass.svg" alt="Diagram: Next.js and FastAPI in the centre. Agents on the left reach career sites, application forms, and the Home Office register. Pipelines on the right keep match scores, queues, and resumes in stored data.">
             <ul>
               <li><strong>Agents:</strong> Playwright scraper, human-in-the-loop AutoApplier, and a research agent that enriches sponsorship history and salary signals.</li>
               <li><strong>Pipelines:</strong> Auth.js sessions (Google or GitHub OAuth, or email and password) with short-lived JWTs in httpOnly cookies, the four-phase resume engine, materialised match scores in PostgreSQL with pgvector, the application state machine, and analytics.</li>
@@ -120,7 +121,8 @@
             <p>
               The implementation stays private. The public repository
               <a href="https://github.com/vb23abo/JobCompass-Public" target="_blank" rel="noopener">JobCompass-Public</a>
-              holds the product write-up: the README, the
+              holds the product write-up: the
+              <a href="https://github.com/vb23abo/JobCompass-Public/blob/main/README.md" target="_blank" rel="noopener">README</a>, the
               <a href="https://github.com/vb23abo/JobCompass-Public/blob/main/JobCompass_PRD.md" target="_blank" rel="noopener">PRD</a>,
               and the
               <a href="https://github.com/vb23abo/JobCompass-Public/blob/main/JobCompass_TRD.md" target="_blank" rel="noopener">TRD</a>.
@@ -156,6 +158,7 @@
             	<h3 class="heading-sidebar">Project links</h3>
               <ul class="categories">
                 <li><a href="https://github.com/vb23abo/JobCompass-Public" target="_blank" rel="noopener">GitHub (public hub)</a></li>
+                <li><a href="https://github.com/vb23abo/JobCompass-Public/blob/main/README.md" target="_blank" rel="noopener">README</a></li>
                 <li><a href="https://github.com/vb23abo/JobCompass-Public/blob/main/JobCompass_PRD.md" target="_blank" rel="noopener">Product requirements</a></li>
                 <li><a href="https://github.com/vb23abo/JobCompass-Public/blob/main/JobCompass_TRD.md" target="_blank" rel="noopener">Technical requirements</a></li>
                 <li><a href="blog-jobcompass-architecture.html">Architecture blog post</a></li>
@@ -210,8 +213,11 @@
               <ul class="list-unstyled">
                 <li><a href="index.html#home-section"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
                 <li><a href="index.html#about-section"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
+                <li><a href="index.html#experience-section"><span class="icon-long-arrow-right mr-2"></span>Experience</a></li>
+                <li><a href="index.html#education-section"><span class="icon-long-arrow-right mr-2"></span>Education</a></li>
+                <li><a href="index.html#services-section"><span class="icon-long-arrow-right mr-2"></span>Expertise</a></li>
+                <li><a href="index.html#skills-section"><span class="icon-long-arrow-right mr-2"></span>Skills</a></li>
                 <li><a href="index.html#projects-section"><span class="icon-long-arrow-right mr-2"></span>Projects</a></li>
-                <li><a href="index.html#blog-section"><span class="icon-long-arrow-right mr-2"></span>Blog</a></li>
                 <li><a href="index.html#contact-section"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
               </ul>
             </div>
@@ -227,11 +233,6 @@
 	              </ul>
 	            </div>
             </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> This website is made with <i class="icon-heart color-danger" aria-hidden="true"></i></p>
           </div>
         </div>
       </div>
