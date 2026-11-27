@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" role="img" aria-labelledby="mhTitle mhDesc">
+  <title id="mhTitle">Mental Health Support Chatbot architecture</title>
+  <desc id="mhDesc">A message is checked for safety first. Guidance writes one card. The local model may only rephrase that card, and memory stays on the same machine.</desc>
+  <rect width="960" height="680" fill="#0b1016"/>
+  <defs>
+    <marker id="mhArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5aa6d6"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #13283a; stroke: #3d8ec4; stroke-width: 1.5; }
+    .lane { fill: none; stroke: #2a5f86; stroke-width: 1.25; stroke-dasharray: 5 4; }
+    .h { fill: #f3f7fb; font: 600 16px Poppins, Arial, sans-serif; }
+    .s { fill: #93b0c8; font: 13px Poppins, Arial, sans-serif; }
+    .label { fill: #7ec0e4; font: 600 12px Poppins, Arial, sans-serif; letter-spacing: 1.2px; }
+  </style>
+
+  <rect class="lane" x="24" y="20" width="912" height="640" rx="16"/>
+  <text class="label" x="480" y="48" text-anchor="middle">SAME MACHINE / ONE STEP AT A TIME</text>
+
+  <rect class="box" x="330" y="68" width="300" height="60" rx="12"/>
+  <text class="h" x="480" y="104" text-anchor="middle">New message</text>
+  <line x1="480" y1="128" x2="480" y2="156" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+
+  <rect class="box" x="250" y="160" width="300" height="68" rx="12"/>
+  <text class="h" x="400" y="188" text-anchor="middle">Safety</text>
+  <text class="s" x="400" y="210" text-anchor="middle">Phrase list, then a local check</text>
+  <line x1="550" y1="194" x2="620" y2="194" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <rect class="box" x="628" y="160" width="280" height="68" rx="12"/>
+  <text class="h" x="768" y="188" text-anchor="middle">Stop</text>
+  <text class="s" x="768" y="210" text-anchor="middle">Crisis line and resources</text>
+
+  <line x1="400" y1="228" x2="400" y2="260" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <rect class="box" x="250" y="264" width="300" height="60" rx="12"/>
+  <text class="h" x="400" y="300" text-anchor="middle">Check-in, only if asked</text>
+
+  <line x1="400" y1="324" x2="400" y2="352" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <rect class="box" x="250" y="356" width="300" height="60" rx="12"/>
+  <text class="h" x="400" y="392" text-anchor="middle">Understanding</text>
+
+  <line x1="400" y1="416" x2="400" y2="444" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <rect class="box" x="180" y="448" width="440" height="68" rx="12"/>
+  <text class="h" x="400" y="476" text-anchor="middle">Guidance writes one card</text>
+  <text class="s" x="400" y="498" text-anchor="middle">Or the signpost card, or nothing</text>
+
+  <line x1="400" y1="516" x2="250" y2="568" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <line x1="400" y1="516" x2="710" y2="568" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#mhArrow)"/>
+  <rect class="box" x="48" y="572" width="404" height="64" rx="12"/>
+  <text class="h" x="250" y="598" text-anchor="middle">Model rephrases the card</text>
+  <text class="s" x="250" y="618" text-anchor="middle">Only the card and the latest message</text>
+  <rect class="box" x="508" y="572" width="404" height="64" rx="12"/>
+  <text class="h" x="710" y="598" text-anchor="middle">Out of bounds</text>
+  <text class="s" x="710" y="618" text-anchor="middle">The card is sent instead</text>
+</svg>

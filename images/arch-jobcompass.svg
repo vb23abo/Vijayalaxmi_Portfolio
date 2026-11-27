@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="jcTitle jcDesc">
+  <title id="jcTitle">JobCompass architecture</title>
+  <desc id="jcDesc">Next.js talks to FastAPI. Agents reach career sites, application forms, and the Home Office register. Pipelines keep auth, matching, and tracking in PostgreSQL, Redis, and resume storage.</desc>
+  <rect width="960" height="560" fill="#0b1016"/>
+  <defs>
+    <marker id="jcArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5aa6d6"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #13283a; stroke: #3d8ec4; stroke-width: 1.5; }
+    .lane { fill: #101820; stroke: #2a5f86; stroke-width: 1.25; }
+    .h { fill: #f3f7fb; font: 600 16px Poppins, Arial, sans-serif; }
+    .s { fill: #93b0c8; font: 13px Poppins, Arial, sans-serif; }
+    .label { fill: #7ec0e4; font: 600 12px Poppins, Arial, sans-serif; letter-spacing: 1.2px; }
+  </style>
+
+  <rect class="box" x="330" y="28" width="300" height="68" rx="12"/>
+  <text class="h" x="480" y="56" text-anchor="middle">Next.js</text>
+  <text class="s" x="480" y="78" text-anchor="middle">What the user sees</text>
+  <line x1="480" y1="96" x2="480" y2="128" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#jcArrow)"/>
+
+  <rect class="box" x="330" y="132" width="300" height="68" rx="12"/>
+  <text class="h" x="480" y="160" text-anchor="middle">FastAPI</text>
+  <text class="s" x="480" y="182" text-anchor="middle">Auth, jobs, applications, prep</text>
+
+  <line x1="400" y1="200" x2="243" y2="252" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#jcArrow)"/>
+  <line x1="560" y1="200" x2="717" y2="252" stroke="#5aa6d6" stroke-width="1.6" marker-end="url(#jcArrow)"/>
+
+  <rect class="lane" x="28" y="252" width="430" height="280" rx="14"/>
+  <text class="label" x="243" y="280" text-anchor="middle">AGENTS / OPEN WEB</text>
+  <rect class="box" x="52" y="300" width="180" height="64" rx="10"/>
+  <text class="h" x="142" y="326" text-anchor="middle">Career sites</text>
+  <text class="s" x="142" y="346" text-anchor="middle">Playwright scraper</text>
+  <rect class="box" x="254" y="300" width="180" height="64" rx="10"/>
+  <text class="h" x="344" y="326" text-anchor="middle">ATS forms</text>
+  <text class="s" x="344" y="346" text-anchor="middle">AutoApplier pauses</text>
+  <rect class="box" x="52" y="386" width="382" height="64" rx="10"/>
+  <text class="h" x="243" y="412" text-anchor="middle">Home Office register</text>
+  <text class="s" x="243" y="432" text-anchor="middle">Weekly sponsorship join</text>
+  <text class="s" x="243" y="500" text-anchor="middle">Adapts when a site changes</text>
+
+  <rect class="lane" x="502" y="252" width="430" height="280" rx="14"/>
+  <text class="label" x="717" y="280" text-anchor="middle">PIPELINES / STORED DATA</text>
+  <rect class="box" x="526" y="300" width="180" height="64" rx="10"/>
+  <text class="h" x="616" y="326" text-anchor="middle">PostgreSQL</text>
+  <text class="s" x="616" y="346" text-anchor="middle">Match scores, pgvector</text>
+  <rect class="box" x="728" y="300" width="180" height="64" rx="10"/>
+  <text class="h" x="818" y="326" text-anchor="middle">Redis</text>
+  <text class="s" x="818" y="346" text-anchor="middle">Queues the work</text>
+  <rect class="box" x="526" y="386" width="382" height="64" rx="10"/>
+  <text class="h" x="717" y="412" text-anchor="middle">Resume storage</text>
+  <text class="s" x="717" y="432" text-anchor="middle">Auth, resume, tracker, analytics</text>
+  <text class="s" x="717" y="500" text-anchor="middle">Deterministic once the data is stored</text>
+</svg>
