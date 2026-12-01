@@ -8835,7 +8835,7 @@ h1, h2, h3, h4, h5,
     color: rgba(255, 255, 255, 0.82); }
 
 .services-1 {
-  margin-bottom: 40px;
+  margin-bottom: 30px;
   padding: 2em;
   background: rgba(255, 255, 255, 0.1);
   width: 100%;
@@ -8941,6 +8941,8 @@ h1, h2, h3, h4, h5,
 .ftco-hireme {
   background: #ffbd39;
   z-index: -1; }
+  .ftco-hireme .btn {
+    margin-bottom: 30px; }
   .ftco-hireme h2 {
     color: #fff;
     font-size: 40px;
@@ -9905,72 +9907,65 @@ body {
     margin-bottom: 16px; }
 }
 
-/* JobCompass project card: light logo on a light card, readable label on small screens */
-#projects-section .project.img {
-  min-height: 320px;
-  background-repeat: no-repeat; }
-
-#projects-section .jc-card {
-  background-color: #f7f8fa;
-  background-size: contain;
-  background-position: center;
-  background-repeat: no-repeat; }
-
-#projects-section .jc-card .text h3 {
-  color: #111; }
-
-#projects-section .jc-card .text span {
-  color: #1a1a1a; }
-
-#projects-section .project .text h3,
-#projects-section .project .text span {
-  color: #111; }
+/* Project cards use the same panel and 30px spacing as Skills and Experience */
+#projects-section .project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 30px;
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 30px; }
 
 @media (max-width: 767.98px) {
-  #projects-section .jc-card {
-    background-size: 188px auto;
-    background-position: center 0;
-    background-color: #f7f8fa; }
-  #projects-section .jc-card .overlay {
-    opacity: 1;
-    background: linear-gradient(to top, #111 0, #111 132px, rgba(17, 17, 17, 0) 132px); }
-  #projects-section .jc-card .text {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 12px;
-    max-width: 100%;
-    padding-left: 12px;
-    padding-right: 12px; }
-  #projects-section .jc-card .text h3 {
-    margin-bottom: 4px;
-    color: #fff; }
-  #projects-section .jc-card .text span {
-    color: #fff;
-    letter-spacing: 1px;
-    line-height: 1.35; }
+  #projects-section .project-grid {
+    grid-template-columns: 1fr; } }
 
-  #projects-section .project.img:not(.jc-card) .overlay {
-    opacity: 1;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.88) 128px, rgba(0, 0, 0, 0.15) 128px); }
-  #projects-section .project.img:not(.jc-card) .text {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 12px;
-    max-width: 100%; }
-  #projects-section .project.img:not(.jc-card) .text h3,
-  #projects-section .project.img:not(.jc-card) .text span {
-    color: #fff; } }
+#projects-section .project-grid > [class*="col-"] {
+  display: flex;
+  width: auto;
+  max-width: none;
+  padding: 0;
+  flex: none; }
 
-.jc-logo {
+a.project-card,
+a.project-card:hover,
+a.project-card:focus {
+  color: inherit;
+  text-decoration: none; }
+
+a.project-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 0; }
+
+a.project-card h2 {
+  font-weight: 700;
+  color: #ffbd39;
+  margin-bottom: 0.5rem; }
+
+a.project-card .project-line {
+  margin: 0;
+  color: #999999;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none; }
+
+#about-section > .container > .row.d-flex,
+#contact-section .contact-form {
+  margin-bottom: 30px; }
+
+.project-recording {
   display: block;
   width: 100%;
-  max-width: 440px;
   height: auto;
-  margin: 0.25rem auto 0;
-  background: #fff;
-  border-radius: 6px; }
+  margin: 0.5rem 0 0.25rem;
+  border-radius: 10px;
+  background: #0b1016; }
 
 .arch-diagram {
   display: block;
